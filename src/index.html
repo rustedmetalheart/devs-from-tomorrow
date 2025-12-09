@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devs From Tomorrow Solutions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header>
+        <div class="container">
+            <img src="images/devswhite.png" alt="Devs Logo" class="logo">
+            <div class="header-actions">
+                <!-- Translate button with icon only -->
+                <button class="translate-btn" title="Translate">
+                    <img src="images/transwhite.png" alt="Translate" class="translate-icon">
+                </button>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#hero" data-pt="INÍCIO" data-en="HOME">INÍCIO</a></li>
+                    <li><a href="#about" data-pt="SOBRE NÓS" data-en="ABOUT US">SOBRE NÓS</a></li>
+                    <li><a href="#clients" data-pt="CLIENTES" data-en="CLIENTS">CLIENTES</a></li>
+                    <li><a href="#contact" data-pt="CONTATO" data-en="CONTACT US">CONTATO</a></li>
+                </ul>
+            </nav>
+            <div class="theme-toggle-wrapper">
+                <button class="theme-toggle" title="Toggle dark/light mode">
+                    <img src="images/sunwhite.png" alt="Toggle theme" class="theme-icon">
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="geometric-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+            <div class="shape shape-6"></div>
+            <div class="shape shape-7"></div>
+            <div class="shape shape-8"></div>
+            <div class="shape shape-9"></div>
+            <div class="shape shape-10"></div>
+        </div>
+        <div class="hero-content">
+            <h1>Devs From</h1>
+            <p>TOMORROW</p>
+            <p>SOLUTIONS</p>
+            <p class="hero-description" id="hero-desc-pt" style="display:block;">Soluções inovadoras de desenvolvimento de software para empresas que buscam excelência tecnológica.</p>
+            <p class="hero-description" id="hero-desc-en" style="display:none;">Innovative software development solutions for companies seeking technological excellence.</p>
+            <button class="cta-button" id="cta-btn-pt" style="display:inline-block;">Fale com a gente</button>
+            <button class="cta-button" id="cta-btn-en" style="display:none;">Talk to us</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="geometric-shapes geometric-shapes-about">
+            <div class="shape shape-about-1"></div>
+            <div class="shape shape-about-2"></div>
+            <div class="shape shape-about-3"></div>
+            <div class="shape shape-about-4"></div>
+        </div>
+        <h2 id="about-title" data-pt="SOBRE NÓS" data-en="ABOUT US">SOBRE NÓS</h2>
+        <p id="about-text-1" data-pt="Somos uma equipe de desenvolvedores apaixonados por tecnologia, dedicados a criar soluções inovadoras e de alta qualidade. Com mais de uma década de experiência em desenvolvimento de software, transformamos ideias em realidade digital." data-en="We are a team of developers passionate about technology, dedicated to creating innovative and high-quality solutions. With over a decade of experience in software development, we transform ideas into digital reality.">Somos uma equipe de desenvolvedores apaixonados por tecnologia, dedicados a criar soluções inovadoras e de alta qualidade. Com mais de uma década de experiência em desenvolvimento de software, transformamos ideias em realidade digital.</p>
+        <p id="about-text-2" data-pt="Nosso compromisso é entregar projetos que superem expectativas, utilizando as melhores práticas e tecnologias mais atuais do mercado." data-en="Our commitment is to deliver projects that exceed expectations, using best practices and the latest technologies on the market.">Nosso compromisso é entregar projetos que superem expectativas, utilizando as melhores práticas e tecnologias mais atuais do mercado.</p>
+    </section>
+
+    <!-- Clients Section -->
+    <section id="clients" class="clients">
+        <div class="geometric-shapes geometric-shapes-clients">
+            <div class="shape shape-clients-1"></div>
+            <div class="shape shape-clients-2"></div>
+            <div class="shape shape-clients-3"></div>
+        </div>
+        <h2 id="clients-title" data-pt="CLIENTES" data-en="CLIENTS">CLIENTES</h2>
+        <div class="clients-carousel">
+            <div class="clients-carousel-track">
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="geometric-shapes geometric-shapes-contact">
+            <div class="shape shape-contact-1"></div>
+            <div class="shape shape-contact-2"></div>
+            <div class="shape shape-contact-5"></div>
+            <div class="shape shape-contact-7"></div>
+            <div class="shape shape-contact-9"></div>
+            <div class="shape shape-contact-10"></div>
+        </div>
+        <h2 id="contact-title" data-pt="CONTATO" data-en="CONTACT US">CONTATO</h2>
+        <p id="contact-desc" data-pt="Entre em contato conosco para discutir seu projeto e descobrir&lt;br&gt;como podemos ajudar sua empresa a crescer." data-en="Get in touch with us to discuss your project and discover&lt;br&gt;how we can help your company grow.">Entre em contato conosco para discutir seu projeto e descobrir<br>como podemos ajudar sua empresa a crescer.</p>
+        <form id="contactForm" class="contact-form">
+            <input type="text" id="input-name" placeholder="Nome" data-pt="Nome" data-en="Name" required>
+            <input type="email" placeholder="E-mail" required>
+            <input type="tel" id="input-phone" placeholder="Telefone" data-pt="Telefone" data-en="Phone Number" required>
+            <input type="text" id="input-subject" placeholder="Assunto" data-pt="Assunto" data-en="Subject" required>
+            <textarea id="input-message" placeholder="Mensagem" data-pt="Mensagem" data-en="Message" rows="5" required></textarea>
+            <div class="g-recaptcha" data-sitekey="6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI" data-callback="onRecaptchaSuccess" data-expired-callback="onRecaptchaExpired"></div>
+            <button type="submit" class="submit-button" id="submit-btn" data-pt="Enviar" data-en="Send">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Client Modal -->
+    <div id="clientModal" class="client-modal">
+        <div class="client-modal-content">
+            <span class="client-modal-close">&times;</span>
+            <div class="client-modal-body">
+                <div class="client-modal-image">
+                    <div class="client-modal-img-placeholder"></div>
+                </div>
+                <div class="client-modal-text">
+                    <h3 id="modal-title" data-pt="Cliente" data-en="Client">Cliente</h3>
+                    <p id="modal-text" data-pt="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur." data-en="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 Devs From Tomorrow Solutions. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
